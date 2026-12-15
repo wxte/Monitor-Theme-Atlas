@@ -4,7 +4,7 @@ Atlas 是为 [Monitor](https://github.com/monitor-probe/monitor) 制作的独立
 
 ![Atlas for Monitor 概览](./preview.png)
 
-当前版本：**v1.0.0**
+当前版本为 **v1.0.1**
 
 ## 主题简介
 
@@ -32,7 +32,3 @@ Monitor支持后台在线检查并更新本主题。
 
 - Monitor：https://github.com/monitor-probe/monitor
 - 官方默认主题：https://github.com/monitor-probe/monitor-theme-default
-
-## 第三方资源
-
-纸飞机图标来自 [Flaticon UIcons](https://www.flaticon.com/free-icon-font/paper-plane_3917567)。
